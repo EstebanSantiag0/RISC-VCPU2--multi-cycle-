@@ -1,0 +1,8 @@
+[Inputs]
+we
+rst
+clk
+=input[31:0]=
+[Outputs]
+=output[31:0]=
+[BiDir]

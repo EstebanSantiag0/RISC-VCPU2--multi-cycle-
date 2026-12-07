@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="immgen">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2026-12-6T2:10:0</timestamp>
+    <pin polarity="Input" x="0" y="-64" name="inst(31:0)" />
+    <pin polarity="Output" x="320" y="-64" name="imm(31:0)" />
+    <graph>
+        <line x2="288" y1="-104" y2="-128" x1="32" />
+        <line x2="288" y1="-128" y2="0" x1="288" />
+        <line x2="32" y1="0" y2="-24" x1="288" />
+        <line x2="32" y1="-24" y2="-104" x1="32" />
+        <rect width="32" x="0" y="-70" height="12" />
+        <line x2="32" y1="-64" y2="-64" x1="0" />
+        <rect width="32" x="288" y="-70" height="12" />
+        <line x2="320" y1="-64" y2="-64" x1="288" />
+        <text style="fontsize:20;fontname:Arial" x="42" y="-64">inst</text>
+        <text style="alignment:RIGHT;fontsize:20;fontname:Arial" x="278" y="-64">imm</text>
+        <attrtext style="alignment:CENTER;fontsize:28;fontname:Arial" attrname="SymbolName" x="160" y="-64" type="symbol" />
+    </graph>
+</symbol>

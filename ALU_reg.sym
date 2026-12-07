@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="ALU_reg">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2026-12-4T3:51:18</timestamp>
+    <pin polarity="Input" x="64" y="0" name="clk" />
+    <pin polarity="Input" x="0" y="-96" name="din(31:0)" />
+    <pin polarity="Output" x="224" y="-96" name="dout(31:0)" />
+    <graph>
+        <rect width="160" x="32" y="-192" height="160" />
+        <line x2="64" y1="-32" y2="-52" x1="52" />
+        <line x2="76" y1="-52" y2="-32" x1="64" />
+        <line x2="64" y1="0" y2="-32" x1="64" />
+        <rect width="32" x="0" y="-102" height="12" />
+        <line x2="32" y1="-96" y2="-96" x1="0" />
+        <rect width="32" x="192" y="-102" height="12" />
+        <line x2="192" y1="-96" y2="-96" x1="224" />
+        <attrtext style="alignment:CENTER;fontsize:24;fontname:Arial" attrname="SymbolName" x="112" y="-136" type="symbol" />
+        <text style="fontsize:20;fontname:Arial" x="42" y="-96">D</text>
+        <text style="alignment:RIGHT;fontsize:20;fontname:Arial" x="182" y="-96">Q</text>
+    </graph>
+</symbol>

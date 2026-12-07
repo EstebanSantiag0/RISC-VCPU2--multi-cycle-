@@ -1,0 +1,4 @@
+[Inputs]
+[Outputs]
+=q[31:0]=
+[BiDir]

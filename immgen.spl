@@ -1,0 +1,5 @@
+[Inputs]
+=inst[31:0]=
+[Outputs]
+=imm[31:0]=
+[BiDir]

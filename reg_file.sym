@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="reg_file">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2026-12-4T3:51:18</timestamp>
+    <pin polarity="Input" x="128" y="-320" name="we" />
+    <pin polarity="Input" x="128" y="0" name="clk" />
+    <pin polarity="Input" x="0" y="-256" name="a0(4:0)" />
+    <pin polarity="Input" x="0" y="-192" name="a1(4:0)" />
+    <pin polarity="Input" x="0" y="-128" name="ad(4:0)" />
+    <pin polarity="Input" x="0" y="-64" name="di(31:0)" />
+    <pin polarity="Output" x="256" y="-256" name="do0(31:0)" />
+    <pin polarity="Output" x="256" y="-192" name="do1(31:0)" />
+    <graph>
+        <rect width="192" x="32" y="-288" height="256" />
+        <line x2="128" y1="-32" y2="-52" x1="116" />
+        <line x2="140" y1="-52" y2="-32" x1="128" />
+        <line x2="128" y1="-320" y2="-288" x1="128" />
+        <line x2="128" y1="0" y2="-32" x1="128" />
+        <rect width="32" x="0" y="-262" height="12" />
+        <line x2="32" y1="-256" y2="-256" x1="0" />
+        <rect width="32" x="0" y="-198" height="12" />
+        <line x2="32" y1="-192" y2="-192" x1="0" />
+        <rect width="32" x="0" y="-134" height="12" />
+        <line x2="32" y1="-128" y2="-128" x1="0" />
+        <rect width="32" x="0" y="-70" height="12" />
+        <line x2="32" y1="-64" y2="-64" x1="0" />
+        <rect width="32" x="224" y="-262" height="12" />
+        <line x2="224" y1="-256" y2="-256" x1="256" />
+        <rect width="32" x="224" y="-198" height="12" />
+        <line x2="224" y1="-192" y2="-192" x1="256" />
+        <text style="fontsize:20;fontname:Arial" x="42" y="-256">a0</text>
+        <text style="fontsize:20;fontname:Arial" x="42" y="-192">a1</text>
+        <text style="fontsize:20;fontname:Arial" x="42" y="-128">ad</text>
+        <text style="fontsize:20;fontname:Arial" x="42" y="-64">di</text>
+        <text style="alignment:RIGHT;fontsize:20;fontname:Arial" x="214" y="-256">do0</text>
+        <text style="alignment:RIGHT;fontsize:20;fontname:Arial" x="214" y="-192">do1</text>
+        <text style="alignment:CENTER;fontsize:20;fontname:Arial" x="128" y="-270">we</text>
+        <attrtext style="alignment:CENTER;fontsize:28;fontname:Arial" attrname="SymbolName" x="144" y="-100" type="symbol" />
+    </graph>
+</symbol>

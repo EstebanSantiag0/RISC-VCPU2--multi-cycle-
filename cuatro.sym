@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="cuatro">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2026-12-6T4:05:0</timestamp>
+    <pin polarity="Output" x="96" y="-32" name="q(31:0)" />
+    <graph>
+        <rect width="64" x="0" y="-64" height="64" />
+        <rect width="32" x="64" y="-38" height="12" />
+        <line x2="64" y1="-32" y2="-32" x1="96" />
+        <text style="alignment:CENTER;fontsize:36;fontname:Arial" x="32" y="-32">4</text>
+    </graph>
+</symbol>

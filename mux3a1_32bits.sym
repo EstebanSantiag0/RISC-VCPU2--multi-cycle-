@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="mux3a1_32bits">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2026-12-4T3:51:18</timestamp>
+    <pin polarity="Input" x="64" y="-224" name="sel(1:0)" />
+    <pin polarity="Input" x="0" y="-160" name="d0(31:0)" />
+    <pin polarity="Input" x="0" y="-96" name="d1(31:0)" />
+    <pin polarity="Input" x="0" y="-32" name="d2(31:0)" />
+    <pin polarity="Output" x="128" y="-96" name="dout(31:0)" />
+    <graph>
+        <line x2="96" y1="-192" y2="-160" x1="32" />
+        <line x2="96" y1="-160" y2="-32" x1="96" />
+        <line x2="32" y1="-32" y2="0" x1="96" />
+        <line x2="32" y1="0" y2="-192" x1="32" />
+        <rect width="12" x="58" y="-224" height="48" />
+        <line x2="64" y1="-224" y2="-176" x1="64" />
+        <rect width="32" x="0" y="-166" height="12" />
+        <line x2="32" y1="-160" y2="-160" x1="0" />
+        <rect width="32" x="0" y="-102" height="12" />
+        <line x2="32" y1="-96" y2="-96" x1="0" />
+        <rect width="32" x="0" y="-38" height="12" />
+        <line x2="32" y1="-32" y2="-32" x1="0" />
+        <rect width="32" x="96" y="-102" height="12" />
+        <line x2="96" y1="-96" y2="-96" x1="128" />
+        <text style="fontsize:20;fontname:Arial" x="42" y="-160">0</text>
+        <text style="fontsize:20;fontname:Arial" x="42" y="-96">1</text>
+        <text style="fontsize:20;fontname:Arial" x="42" y="-32">2</text>
+        <attrtext style="alignment:TCENTER;fontsize:20;fontname:Arial" attrname="SymbolName" x="64" y="8" type="symbol" />
+    </graph>
+</symbol>

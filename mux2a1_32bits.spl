@@ -1,0 +1,7 @@
+[Inputs]
+sel
+=d0[31:0]=
+=d1[31:0]=
+[Outputs]
+=y[31:0]=
+[BiDir]

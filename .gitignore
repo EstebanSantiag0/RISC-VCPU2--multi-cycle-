@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------
+# Notas personales y material de estudio (no son parte del CPU)
+# ---------------------------------------------------------------
+CLAUDE.md
+.claude/
+ideas_para_recordar.md
+ejemplo.md
+guide/
+preflight.sh
+
+# Material de referencia de terceros (datasheets, especificaciones, WAD, doomgeneric)
+reference/
+build/
+
+# Copias de respaldo de dibujos y esquematicos
+simbolos_originales/
+respaldo_puertos/
+
+# ---------------------------------------------------------------
+# Archivos que genera Xilinx ISE 14.7 (se regeneran al compilar/simular)
+# ---------------------------------------------------------------
+*.cmd_log
+*.lso
+*.ngc
+*.ngd
+*.ngr
+*.ncd
+*.pcf
+*.bit
+*.bgn
+*.bld
+*.drc
+*.map
+*.mrp
+*.par
+*.pad
+*.prj
+*.stx
+*.syr
+*.twr
+*.twx
+*.unroutes
+*.xpi
+*.xrpt
+*.xwbt
+*.bmm
+*.gise
+*.jhd
+*.schlog
+*.xmsgs
+*_summary.html
+_xmsgs/
+xst/
+isim/
+iseconfig/
+ipcore_dir/
+xlnx_auto_0_xdb/
+_ngo/
+webtalk*
+sch2HdlBatchFile
+xilinxsim.ini
+
+# Simulacion (ISim)
+*.wdb
+*.exe
+fuse.*
+fuseRelaunch.cmd
+isim.cmd
+isim.log
+main.vhf
+
+# Basura de editores / sistema
+*~
+*.swp
+.DS_Store
+__pycache__/
